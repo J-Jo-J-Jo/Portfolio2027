@@ -1,0 +1,131 @@
+/* -----Home page panels----- */
+
+.RightPanel {
+    border: 0.15rem solid white;
+    background-color: #14121ed0;
+}
+
+.ContentCard {
+    padding: 0.8rem;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+/* -----Home page introduction----- */
+
+.IntroContent {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.InstituteInfo {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.TrainingInfo {
+    display: flex;
+    flex-direction: column;
+}
+
+.SocialLinks {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: row;
+    gap: 0.7rem;
+    flex-wrap: wrap;
+}
+
+.SocialLink {
+    padding: 0.5rem;
+    border: 0.1rem solid #3c314c;
+}
+
+/* -----Home page action buttons----- */
+
+.HomeActions {
+    display: flex;
+    gap: 0.7rem;
+    margin-bottom: 1rem;
+}
+
+.LargeButton {
+    border-radius: 2rem;
+    border: 0.1rem solid #873bd5;
+    padding: 0.7rem;
+    padding-left: 1.4rem;
+    padding-right: 1.4rem;
+    align-content: center;
+    color: white;
+    display: inline-block;
+}
+
+/* -----Featured discover button animation----- */
+
+.LargeButton.Discover {
+    background: linear-gradient(to right, #b74629, #b52b80, #6825cf);
+    border: none;
+}
+
+.LargeButton.Discover:hover {
+    background: linear-gradient(to right, #b74629, #b52b80, #6825cf, #b52b80, #b74629);
+    border: none;
+    background-size: 200% auto;
+    animation: gradientAnimation 3s linear infinite;
+}
+
+@keyframes gradientAnimation {
+    0% {
+        background-position: 200% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.RightPanelContent {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+/* -----Home page presentation text and decoration----- */
+
+.RightPanelText {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.CornerTriangle {
+    width: 12rem;
+    height: 12rem;
+    background: linear-gradient(135deg, #ff9a6c, #f078c0, #873bd5);
+    clip-path: polygon(100% 0, 100% 100%, 0 100%);
+    position: absolute;
+    right: 0;
+    bottom: 0;
+}
+
+h4 {
+    color: #f476bd;
+    font-weight: normal;
+    display: inline-block;
+    transform: scaleX(1);
+    letter-spacing: 0.1rem;
+}
+
+/* -----Responsivity----- */
+
+@media screen and (max-width: 630px) {
+    .RightPanelContent {
+        flex-wrap: wrap;
+    }
+}

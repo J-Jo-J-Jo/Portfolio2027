@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Stages</title>
+        <link rel="stylesheet" href="../css/common.css">
+        <link rel="stylesheet" href="../css/projets.css">
+        <link rel="stylesheet" href="../css/stages.css">
+    </head>
+    <body>
+        <main>
+            <nav>
+                <div class="NavLeft">
+                    <h3 class="UppercaseText">Portfolio E5</h3>
+                </div>
+                <div class="NavRight">
+                    <a class="NavButton" href="../index.html">Accueil</a>
+                    <a class="NavButton" href="bts-competences.html">BTS & Compétences</a>
+                    <a class="NavButton" href="projets.html">Projets</a>
+                    <a class="NavButton active" href="stages.html">Stages</a>
+                    <a class="NavButton" href="veilles.html">Veilles</a>
+                </div>
+            </nav>
+            <div class="PageContent">
+                <hr>
+                <div class="SectionLayout">
+                    <div class="SectionIntro">
+                        <h5 class="UppercaseText">section 04</h5>
+                        <p class="h7 UppercaseText">Stages</p>
+                        <span>Périodes en entreprise documentées : présentation de la structure, missions réalisées, <br>
+                            compétences mobilisées et bilan de chaque intervention.</span>
+                    </div>
+                </div>
+                <div class="MiddleContent">
+                    <div class="ProjectList">
+                        <input type="checkbox" id="ProjectToggleOne"/>
+                        <label class="ProjectCard" for="ProjectToggleOne">
+                            <div class="ProjectHeader">
+                                <div class="ProjectHeaderLeft">
+                                    <div class="ProjectDetails">
+                                        <h6>01</h6>
+                                    </div>
+                                    <div class="ProjectDetails">
+                                        <strong>Jonathan Richeton</strong>
+                                        <div class="Tools">
+                                            <div class="TechTag"><h4>Stage BTS SIO</h4></div>
+                                        </div>
+                                        <div>
+                                            <div class="TinyDescription">Marketing et accompagnement au développement d'entreprises</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="ProjectHeaderRight">
+                                    <div class="SkillBadge">
+                                        <strong>C1</strong>
+                                    </div>
+                                    <div class="SkillBadge">
+                                        <strong>C3</strong>
+                                    </div>
+                                    <div class="SkillBadge">
+                                        <strong>C4</strong>
+                                    </div>
+                                    <div class="SkillBadge">
+                                        <strong>C5</strong>
+                                    </div>
+                                    <div class="SkillBadge">
+                                        <strong>C6</strong>
+                                    </div>
+                                </div>
+                            </div>
+                            <hr>
+                            <div class="ProjectContent">
+                                <div class="Content">
+                                    <div class="ContentColumn">
+                                        <div class="ContentSection">
+                                            <h5 class="UppercaseText white">Secteur d'activité</h5>
+                                            <span>Marketing et accompagnement au développement d'entreprises</span>
+                                        </div>
+                                        <div class="ContentSection">
+                                            <h5 class="UppercaseText white">Équipe</h5>
+                                            <span>5 collaborateurs - 1,5 M€ de CA en 2025</span>
+                                        </div>
+                                        <div class="ContentSection">
+                                            <h5 class="UppercaseText white">Période</h5>
+                                            <span>18 mai – 26 juin - 6 semaines</span>
+                                        </div>
+                                    </div>
+                                    <div class="ContentColumn">
+                                        <div class="ContentSection">
+                                            <h5 class="UppercaseText white">Présentation</h5>
+                                            <span>Jonathan Richeton est une entreprise spécialisée dans le marketing, 
+                                                qui travaille avec tout type d'entreprise pour les aider à se développer. 
+                                                Elle compte 5 collaborateurs (mon tuteur, 2 associés et 3 chargés de projet) 
+                                                et a réalisé 1,5M de chiffre d'affaires en 2025.</span>
+                                        </div>
+                                        <div class="ContentSection">
+                                            <h5 class="UppercaseText white">Missions confiées</h5>
+                                            <span>Stage de 6 semaines (du 18 mai au 26 juin). J'ai travaillé seul sur Scraping Master, 
+                                                une application web qui récupère automatiquement des produits AliExpress et les envoie sur la boutique Shopify du client. 
+                                                Mon tuteur validait les étapes.</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="Separator"><hr></div>
+                                <div class="ContentMissions">
+                                    <div class="Missions">
+                                        <h5 class="white">Mission 1 - Site web et système de connexion</h5>
+                                        <ul>
+                                            <li><span><strong>Contexte et objectifs</strong> : page d'accueil, connexion/inscription et page de profil pour gérer son abonnement.</span></li>
+                                            <li><span><strong>Travail réalisé</strong> : pages PHP (index.php, auth.php, profile.php) et base MySQL pour les utilisateurs.</span></li>
+                                            <li><span><strong>Outils</strong> : PHP, MySQL, HTML/CSS, Apache sur VPS OVH.</span></li>
+                                            <li><span><strong>Résultats</strong> : inscription, connexion et profil fonctionnels. Le paiement des abonnements n'a pas été réalisé faute de temps.</span></li>
+                                            <li><span><strong>Bilan</strong> : les utilisateurs étaient déconnectés au bout d'un certain temps. J'ai mieux compris la création de comptes et l'utilisation des bases de données avec PHP.</span></li>
+                                        </ul>
+                                    </div>
+                                    <div class="Missions">
+                                        <h5 class="white">Mission 2 - Scraper AliExpress</h5>
+                                        <ul>
+                                            <li><span><strong>Contexte et objectifs</strong> : permettre aux utilisateurs de renseigner leurs infos Shopify et le lien AliExpress, et de suivre le scraping.</span></li>
+                                            <li><span><strong>Travail réalisé</strong> : script TypeScript avec Playwright, qui sauvegarde les données dans un fichier JSON (un fichier par client, pour éviter les conflits si deux personnes scrapent en même temps). Détection des captchas avec un bouton pour reprendre le scraping, et correction des timeouts (networkidle → domcontentloaded).</span></li>
+                                            <li><span><strong>Outils</strong> : TypeScript, Playwright, Node.js, JSON.</span></li>
+                                            <li><span><strong>Résultats</strong> : scraper fonctionnel, par page de catégorie ou produit individuel.</span></li>
+                                            <li><span><strong>Bilan</strong> : découverte de Playwright et TypeScript, et progrès en résolution de problèmes. La gestion des captchas reste à améliorer.</span></li>
+                                        </ul>
+                                    </div>
+                                    <div class="Missions">
+                                        <h5 class="white">Mission 3 : Reformulation des fiches produit par IA</h5>
+                                        <ul>
+                                            <li><span><strong>Contexte et objectifs</strong> : les descriptions AliExpress sont souvent mal traduites, il fallait des fiches professionnelles.</span></li>
+                                            <li><span><strong>Travail réalisé</strong> : script rewrite-products.js qui envoie chaque produit (texte et images en base64) à GPT-4o. Un champ ia_traite évite de payer deux fois pour le même produit, et une seconde tentative automatique gère les réponses GPT avec du texte autour du JSON.</span></li>
+                                            <li><span><strong>Outils</strong> : JavaScript, API OpenAI (GPT-4o), node-fetch.</span></li>
+                                            <li><span><strong>Résultats</strong> : fiches produit complètes générées automatiquement (titres, blocs de texte, FAQ).</span></li>
+                                            <li><span><strong>Bilan</strong> : première utilisation d'une API d'IA : envoi de texte et d'images, gestion des réponses JSON.</span></li>
+                                        </ul>
+                                    </div>
+                                    <div class="Missions">
+                                        <h5 class="white">Mission 4 - Publication automatique sur Shopify</h5>
+                                        <ul>
+                                            <li><span><strong>Contexte et objectifs</strong> : envoyer les fiches dans la boutique du client sans copier-coller.</span></li>
+                                            <li><span><strong>Travail réalisé</strong> : script indexJSON.ts via l'API GraphQL Admin de Shopify (titre, description, images, caractéristiques, métadonnées). Images retouchées sur fond blanc avec gpt-image-1.</span></li>
+                                            <li><span><strong>Outils</strong> : TypeScript, API GraphQL Shopify, gpt-image-1, token Shopify.</span></li>
+                                            <li><span><strong>Résultats</strong> : produits créés automatiquement dans la boutique Shopify.</span></li>
+                                            <li><span><strong>Bilan</strong> : difficulté avec les types de métadonnées (single_line_text_field / rich_text_field) et DALL-E 2 indisponible (remplacé par gpt-image-1). J'ai appris à lire la documentation d'une API et à l'utiliser dans un projet réel.</span></li>
+                                        </ul>
+                                    </div>
+                                    <div class="Missions">
+                                        <h5 class="white">Mission 5 - Interface web et formulaire de scraping</h5>
+                                        <ul>
+                                            <li><span><strong>Contexte et objectifs</strong> : permettre aux utilisateurs de renseigner leurs infos Shopify et le lien AliExpress, et de suivre le scraping.</span></li>
+                                            <li><span><strong>Travail réalisé</strong> : formulaire (form.php) et page scraper-processing.php avec console de logs en temps réel grâce aux Server-Sent Events, ce qui a corrigé la barre de progression bloquée à 0 % puis 100 %.</span></li>
+                                            <li><span><strong>Outils</strong> : PHP, JavaScript (SSE), HTML5, CSS (thème sombre).</span></li>
+                                            <li><span><strong>Résultats</strong> : interface complète au design professionnel.</span></li>
+                                            <li><span><strong>Bilan</strong> : j'ai appris à faire communiquer un serveur PHP avec le navigateur en temps réel et progressé en CSS.</span></li>
+                                        </ul>
+                                    </div>
+                                    <div class="Missions">
+                                        <h5 class="white">Mission 6 - Mise en ligne sur VPS et sécurité</h5>
+                                        <ul>
+                                            <li><span><strong>Contexte et objectifs</strong> : passer du développement local (XAMPP) à une application accessible depuis un navigateur.</span></li>
+                                            <li><span><strong>Travail réalisé</strong> : VPS OVH avec Apache, PHP, MariaDB et Node.js. Migration de la base et du code, adaptation des chemins spécifiques à Windows, accès en SSH et pare-feu ufw.</span></li>
+                                            <li><span><strong>Outils</strong> : Ubuntu, Apache, MariaDB, SSH, ufw.</span></li>
+                                            <li><span><strong>Résultats</strong> : application en ligne et fonctionnelle. Le HTTPS n'a pas pu être mis en place avant la fin du stage.</span></li>
+                                            <li><span><strong>Bilan</strong> : problèmes de droits MySQL et de variables d'environnement, avec des identifiants finalement placés dans db.php (peu sécurisé). J'ai appris à gérer un serveur Linux.</span></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </body>
+</html>

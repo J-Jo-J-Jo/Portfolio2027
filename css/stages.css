@@ -1,0 +1,17 @@
+.TinyDescription {
+    font-size: 0.7rem;
+    color: rgb(183, 168, 197);
+}
+
+.Content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.Separator {
+    width: 100%;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}

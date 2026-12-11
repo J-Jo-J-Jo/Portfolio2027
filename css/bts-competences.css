@@ -1,0 +1,120 @@
+/* -----Training and specialization panels----- */
+
+.RightPanel {
+    gap: 1rem;
+}
+
+.RightCard {
+    padding: 1.3rem;
+}
+
+.RightCard.Compact {
+    background-color: #282237;
+}
+
+.MiddleContent {
+    display: flex;
+    flex-direction: column;
+    padding: 2rem;
+    gap: 4rem;
+}
+
+.ContentCard {
+    padding: 0.8rem;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    gap: 0.5rem;
+    max-width: 30%;
+}
+
+.TrainingGoals {
+    display: flex;
+    flex-direction: column;
+}
+
+.GoalList {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.SkillList {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+h4 {
+    display: inline-block;
+    transform: scaleX(1);
+    letter-spacing: 0.05rem;
+    font-size: 2rem;
+    font-weight: bolder;
+}
+
+/* -----Training schedule table----- */
+
+table {
+    border: 0.1rem solid #3c314c;
+    border-collapse: collapse;
+    display: flex;
+    flex-direction: column;
+}
+
+tr {
+    display: flex;
+    justify-content: space-between;
+}
+
+td {
+    padding: 0.5rem;
+    border: 0.1rem solid #3c314c;
+    width: 100%;
+}
+
+th {
+    padding: 0.5rem;
+    border: 0.1rem solid #3c314c;
+    width: 100%;
+}
+
+.left {
+    text-align: left;
+}
+
+.right {
+    text-align: right;
+}
+
+thead {
+    background-color: #2822377e;
+}
+
+tbody {
+    background-color: #28223756;
+}
+
+/* -----Responsive training cards and goals----- */
+
+@media screen and (max-width: 1300px) {
+
+    .ContentCard {
+        max-width: 45%;
+    }
+}
+
+@media screen and (max-width: 850px) {
+
+    .ContentCard {
+        max-width: 100%;
+    }
+}
+
+@media screen and (max-width: 650px) {
+
+    .GoalList {
+        flex-wrap: wrap;
+    }
+}
